@@ -1,0 +1,271 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2379 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (What is it for?) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (A laboratory for learning) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (FPGA Analyzer studies files describing digital circuits. No FPGA board is) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (required. The program is written in Python and currently has an Italian) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 629 Tm (graphical interface.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 596 Tm (Step 1: your files) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 576 Tm (RTL inventory, version comparison, duplicate detection and report) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 561 Tm (generation. Original sources are not modified.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 528 Tm (Steps 2-5: the laboratory) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 508 Tm (Separate experiments with public and educational circuits. They do not) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 493 Tm (automatically analyse files loaded in Step 1.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 460 Tm (Recommended workflow) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 440 Tm (Step 1 and self-tests; optional Step 2; full Step 3; then Step 4 and/or Step) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 425 Tm (5.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 392 Tm (Limits) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 372 Tm (It does not create RBF files, program FPGAs or edit HDL. It cannot reliably) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 357 Tm (identify unknown algorithms and does not analyse licences.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 324 Tm (Contents) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 304 Tm (2 Basics and LUTs; 3 Mac and Linux installation; 4 Using Step 1; 5 Steps 2-5) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 289 Tm (benchmarks; 6 Results, files and glossary.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (1 / 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2991 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (FPGA, RTL and LUTs) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (FPGA, HDL, RTL) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (FPGA: a reconfigurable chip made of logic, registers and memories. HDL:) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (hardware description language, such as Verilog. RTL: a description of data) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 629 Tm (processing and transfers between registers.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 596 Tm (Netlist and synthesis) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 576 Tm (A netlist lists cells and connections. Synthesis \(here Yosys\) translates) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 561 Tm (compatible HDL into a logic representation. Physical implementation and) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 546 Tm (timing require other tools.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 513 Tm (LUT \(Look-Up Table\)) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 493 Tm (A programmable truth table assigns an output to each combination of input) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 478 Tm (bits. For example, AND returns 1 only when both inputs are 1; XOR returns 1) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 463 Tm (when they differ.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 430 Tm (Truth table) Tj ET
+0.93 0.96 0.96 rg 46 341 503 80 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 410 Tm (A   B   AND XOR) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 395 Tm (0   0    0   0) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 380 Tm (0   1    0   1) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 365 Tm (1   0    0   1) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 350 Tm (1   1    1   0) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 317 Tm (Sizes) Tj ET
+0.93 0.96 0.96 rg 46 243 503 65 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 297 Tm (LUT3: 3 inputs,  8 combinations) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 282 Tm (LUT4: 4 inputs, 16 combinations) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 267 Tm (LUT5: 5 inputs, 32 combinations) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 252 Tm (LUT6: 6 inputs, 64 combinations) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 219 Tm (ALM and RBF) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 199 Tm (ALM: a physical Cyclone V logic block; a generic Yosys LUT is not equivalent) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 184 Tm (to an ALM. RBF: a binary FPGA configuration, not an accepted RTL input.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (2 / 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 2588 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (Mac and Linux installation) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (Requirements) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (Python 3.10+ with Tkinter. Yosys for Steps 3 and 5. Git and internet access) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (to download public references. Open Terminal in the repository directory.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 611 Tm (macOS: run from source) Tj ET
+0.93 0.96 0.96 rg 46 552 503 50 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 591 Tm (python3 -m tkinter) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 576 Tm (python3 FPGA_Analyzer_Step5_Integrato.py --selftest) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 561 Tm (python3 FPGA_Analyzer_Step5_Integrato.py) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 528 Tm (macOS: ARM64 build) Tj ET
+0.93 0.96 0.96 rg 46 469 503 50 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 508 Tm (brew install yosys) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 493 Tm (bash Compila_APP_ARM64.command) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 478 Tm (open "dist/FPGA Analyzer Integrato.app") Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 445 Tm (Linux Debian / Ubuntu) Tj ET
+0.93 0.96 0.96 rg 46 371 503 65 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 425 Tm (sudo apt update) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 410 Tm (sudo apt install python3 python3-tk git yosys xdg-utils) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 395 Tm (bash Avvia_Linux.sh --selftest) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 380 Tm (bash Avvia_Linux.sh) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 347 Tm (Notes) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 327 Tm (On other distributions use the local package manager. Tkinter needs a) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 312 Tm (graphical desktop. The same source runs on Mac and Linux. The Mac app needs) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 297 Tm (ARM64 Python, not Rosetta, and is not notarised. Verify the build on your) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 282 Tm (Mac. Linux ARM64 remains untested.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (3 / 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 2625 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (Step 1: analyse your own files) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (1. Add RTL) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (In Analisi RTL e confronto \(RTL analysis and comparison\), choose Aggiungi) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (RTL to select .v, .sv, .vh or .svh files. Aggiungi cartella searches) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 629 Tm (subdirectories too.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 596 Tm (2. Analyse) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 576 Tm (Rimuovi dalla lista removes only the list entry. Analizza starts the scan;) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 561 Tm (Annulla cancels the RTL scan.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 528 Tm (3. Read the report) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 508 Tm (The program counts textual constructs: modules, assign, always,) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 493 Tm (declarations, operators and instances. It does not reconstruct all) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 478 Tm (connections. Names and widths are hints, not proof of function.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 445 Tm (4. Compare) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 425 Tm (SHA-256 is a content fingerprint. Identical hashes indicate byte-identical) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 410 Tm (files with extremely high confidence. Different hashes do not prove) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 395 Tm (functional differences.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 362 Tm (5. Export) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 342 Tm (Use Esporta TXT, CSV or JSON. Reports may contain local paths: review them) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 327 Tm (before sharing. Always keep your original files.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 294 Tm (Example) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 274 Tm (Load two public versions of the same Verilog module. Compare size, hash and) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 259 Tm (module count. Export CSV and open it in a spreadsheet.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (4 / 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 2710 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (Steps 2-5: benchmarks and LUTs) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (Step 2: lexical analysis) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (14 educational cases: explicit names, renamed examples and controls. Select) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (Step 2 in Benchmark e LUT and start the benchmark. Reference downloads are) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 629 Tm (optional.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 596 Tm (Step 3: Yosys synthesis) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 576 Tm (Ten circuits: four public references and six local controls. Full mode) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 561 Tm (produces 20 syntheses \(gates and LUT4\). Do not select local controls only) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 546 Tm (for the full workflow. Confirm public-source downloads.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 513 Tm (Keep the Step 3 directory) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 493 Tm (In Step 4 or 5 select the timestamped directory containing) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 478 Tm (benchmark_step3.json and work/. Do not move only the report.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 445 Tm (Step 4: LUT mathematics) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 425 Tm (Reads Step 3 netlists and measures balance, ANF degree, support and) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 410 Tm (nonlinearity. It does not rerun synthesis.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 377 Tm (Step 5: experimental comparison) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 357 Tm (15 reference and control circuits, each mapped to LUT3, LUT4, LUT5 and LUT6:) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 342 Tm (60 syntheses. Evaluates metrics and errors on separate controls.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 309 Tm (How to run) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 289 Tm (Select the step, the Step 3 directory when required, and the output) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 274 Tm (location. Click Avvia benchmark. Self-tests check basic functions, not) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 259 Tm (classifier reliability.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (5 / 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 3134 >>
+stream
+0.04 0.28 0.32 rg 0 746 595 96 re f
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 46 806 Tm (FPGA ANALYZER  /  INTEGRATED STEPS 1-5) Tj ET
+0.8 0.93 0.93 rg BT /F1 10 Tf 1 0 0 1 46 782 Tm (User guide | v1.0) Tj ET
+0.04 0.28 0.32 rg BT /F2 22 Tf 1 0 0 1 46 715 Tm (Results, files and glossary) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 679 Tm (Metrics) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 659 Tm (Balance: proportion of 0 and 1 outputs. ANF: algebraic normal form \(Boolean) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 644 Tm (polynomial\); degree: maximum variables in a term. Walsh: correlations with) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 629 Tm (linear functions. Nonlinearity: distance from the closest affine function.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 596 Tm (Other terms) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 576 Tm (Flip-flop: one-bit storage. XOR: exclusive OR. CRC: error check. LFSR:) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 561 Tm (linear feedback shift register. AES: cipher. SHA-256: hash. XTEA: block) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 546 Tm (cipher. Benchmark: repeatable test.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 513 Tm (File types) Tj ET
+0.93 0.96 0.96 rg 46 364 503 140 re f
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 493 Tm (.py       Python source) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 478 Tm (.v/.sv    HDL sources; .vh/.svh includes) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 463 Tm (.json     netlist or structured report) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 448 Tm (.csv      spreadsheet-friendly table) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 433 Tm (.txt/.log report and diagnostics) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 418 Tm (.ys       Yosys script) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 403 Tm (.command  Mac launcher; .sh Linux script) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 388 Tm (.icns     Mac icon; .app application) Tj ET
+0.13 0.19 0.24 rg BT /F3 10 Tf 1 0 0 1 55 373 Tm (.pdf      manual; .rbf FPGA configuration) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 340 Tm (Interpretation) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 320 Tm (A high metric does not prove cryptography. In the previous Step 5 benchmark,) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 305 Tm (14 of 16 holdout control evaluations were false positives. Results depend on) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 290 Tm (Yosys and logic mapping.) Tj ET
+0.04 0.28 0.32 rg BT /F2 12 Tf 1 0 0 1 46 257 Tm (Troubleshooting) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 237 Tm (For missing Tkinter try python3 -m tkinter. For missing Yosys try yosys -V.) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 222 Tm (If Step 4/5 cannot find data, select the entire full Step 3 directory.) Tj ET
+0.13 0.19 0.24 rg BT /F1 11 Tf 1 0 0 1 46 207 Tm (Review the log before restarting.) Tj ET
+0.8 0.86 0.87 RG 46 49 m 549 49 l S
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 46 32 Tm (github.com/bonna79/FPGA_Analyzer) Tj ET
+0.13 0.19 0.24 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (6 / 6) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000149 00000 n 
+0000000219 00000 n 
+0000000294 00000 n 
+0000000362 00000 n 
+0000000508 00000 n 
+0000002938 00000 n 
+0000003084 00000 n 
+0000006126 00000 n 
+0000006274 00000 n 
+0000008914 00000 n 
+0000009062 00000 n 
+0000011739 00000 n 
+0000011887 00000 n 
+0000014649 00000 n 
+0000014797 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+17983
+%%EOF
